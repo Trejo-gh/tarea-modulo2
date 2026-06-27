@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Somos lo mejor en Streaming | NexoPlay</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <!-- Contenedor principal -->
+    <div class="app-container">
+
+        <!-- HEADER -->
+        <header class="site-header">
+            <h1>Bienvenido a NexoPlay</h1>
+        </header>
+
+        <!-- MAIN: Grid (sidebar + contenido) -->
+        <main class="main-grid">
+
+            <!-- SIDEBAR -->
+            <aside class="menu lateral">
+                <nav class="menu-navegacion">
+                    <ul>
+                        <li><a href="#anime">Anime</a></li>
+                        <li><a href="#esports">eSports</a></li>
+                        <li><a href="#formulario-contacto">Soporte</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- CONTENIDO PRINCIPAL (todas las secciones) -->
+            <div class="contenido-principal">
+
+                <!-- SECCIÓN ANIME -->
+                <section id="anime" class="seccion-cards">
+                    <h2>ANIME</h2>
+                    <div class="grid-tarjetas">
+                        <!-- Tarjeta 1 -->
+                        <article class="tarjeta">
+                            <img src="img/dbz.png" alt="imagen que muestra a los guerreros del anime dragon ball z" />
+                            <div class="tarjeta-contenido">
+                                <h3>Dragon Ball Z</h3>
+                                <button>Reproducir</button>
+                            </div>
+                        </article>
+                        <!-- Tarjeta 2 -->
+                        <article class="tarjeta">
+                            <img src="img/aot.jpg" alt="imagen que muestra al protagonista del anime attack on titan" />
+                            <div class="tarjeta-contenido">
+                                <h3>Attack on Titan</h3>
+                                <button>Reproducir</button>
+                            </div>
+                        </article>
+                        <!-- Tarjeta 3 -->
+                        <article class="tarjeta">
+                            <img src="img/deathn.png" alt="imagen que muestra al protagonista del anime death note" />
+                            <div class="tarjeta-contenido">
+                                <h3>Death Note</h3>
+                                <button>Reproducir</button>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- CALENDARIO ANIME -->
+                <section id="calendario-anime" class="seccion-tabla">
+                    <h2>Próximos Lanzamientos de anime</h2>
+                    <div class="tabla-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Fecha</th>
+                                    <th>Título</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>29 de junio 2026</td>
+                                    <td>One Piece</td>
+                                </tr>
+                                <tr>
+                                    <td>3 de julio de 2026</td>
+                                    <td>Pokémon</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- SECCIÓN ESPORTS -->
+                <section id="esports" class="seccion-cards">
+                    <h2>ESPORTS</h2>
+                    <div class="grid-tarjetas">
+                        <!-- Tarjeta 4 -->
+                        <article class="tarjeta">
+                            <img src="img/mk.jpg" alt="la imagen muestra a los combatientes del juego mortal kombat"/>
+                            <div class="tarjeta-contenido">
+                                <h3>Torneo mortal kombat</h3>
+                                <button>Reproducir</button>
+                            </div>
+                        </article>
+                        <!-- Tarjeta 5 -->
+                        <article class="tarjeta">
+                            <img src="img/csgo.jpg" alt="imagen de la portada del juego counter strike global offensive" />
+                            <div class="tarjeta-contenido">
+                                <h3>CS GO</h3>
+                                <button>Reproducir</button>
+                            </div>
+                        </article>
+                        <!-- Tarjeta 6 -->
+                        <article class="tarjeta">
+                            <img src="img/quakech.jpg" alt="imagen que muestra gameplaydel juego quake" />
+                            <div class="tarjeta-contenido">
+                                <h3>QUAKE</h3>
+                                <button>Reproducir</button>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- CALENDARIO ESPORTS -->
+                <section id="calendario-esports" class="seccion-tabla">
+                    <h2>Próximos Lanzamientos de esports</h2>
+                    <div class="tabla-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Fecha</th>
+                                    <th>Título</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>30 de junio 2026</td>
+                                    <td>Torneo FC26</td>
+                                </tr>
+                                <tr>
+                                    <td>5 de julio de 2026</td>
+                                    <td>Torneo de verano Valorant</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- FORMULARIO DE CONTACTO -->
+                <section id="formulario-contacto" class="seccion-formulario">
+                    <h2>Contacto</h2>
+                    <form action="#" method="post" class="formulario-contacto">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" />
+
+                        <label for="comentarios">Comentarios adicionales:</label>
+                        <textarea id="comentarios" name="comentarios" rows="3" placeholder="Tu mensaje..."></textarea>
+
+                        <input type="submit" id="btn-enviar" value="Enviar Mensaje" />
+                    </form>
+                </section>
+
+            </div>
+            <!-- /contenido-principal -->
+
+        </main>
+        <!-- /main-grid -->
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+            <p>&copy; NexoPlay. Todos los derechos reservados</p>
+            <p>para más información puedes escribirnos a: info@nexoplay.com</p>
+        </footer>
+
+    </div>
+    <!-- /app-container -->
+</body>
+</html>
